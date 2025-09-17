@@ -1,0 +1,19 @@
+s3-project-Terraform-Modules->
+
+Modules/
+ ├── main.tf
+ ├── variables.tf
+ ├── outputs.tf
+ ├── backup-storage/
+ │    ├── main.tf
+ │    ├── variables.tf
+ │    └── outputs.tf
+ ├── log-storage/
+ │    ├── main.tf
+ │    ├── variables.tf
+ │    └── outputs.tf
+ └── static-assets/
+      ├── main.tf
+      ├── variables.tf
+      └── outputs.tf
+
